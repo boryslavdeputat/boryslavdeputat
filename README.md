@@ -112,6 +112,19 @@ Each kit: **management overview**, **who to call at AWS/Microsoft**, **sysadmin 
 </details>
 
 <details open>
+<summary><b>AI engineering</b></summary>
+
+| Repo | Focus |
+|------|--------|
+| [llm-evals-lab](https://github.com/boryslavdeputat/llm-evals-lab) | LLM evals · variance · cost tracking · guardrails |
+| [agent-ci-sandbox](https://github.com/boryslavdeputat/agent-ci-sandbox) | AI agent in CI/CD · approval gate · audit log |
+| [ai-platform-security-baseline](https://github.com/boryslavdeputat/ai-platform-security-baseline) | AI platform threat model · controls checker |
+| [infra-automation-toolkit](https://github.com/boryslavdeputat/infra-automation-toolkit) | Health checks · cost cleanup · patch windows |
+| [llm-observability-kit](https://github.com/boryslavdeputat/llm-observability-kit) | LLM metrics · Grafana · Prometheus alerts |
+
+</details>
+
+<details open>
 <summary><b>On-prem / Hyper-V / VMware to cloud</b></summary>
 
 | Repo | Focus |

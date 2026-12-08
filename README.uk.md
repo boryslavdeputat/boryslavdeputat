@@ -112,6 +112,19 @@ Languages    │  Python · PowerShell · Bash
 </details>
 
 <details open>
+<summary><b>AI-інженерія</b></summary>
+
+| Репозиторій | Фокус |
+|------|--------|
+| [llm-evals-lab](https://github.com/boryslavdeputat/llm-evals-lab) | Оцінка LLM · розкид · облік вартості · guardrails |
+| [agent-ci-sandbox](https://github.com/boryslavdeputat/agent-ci-sandbox) | AI-агент у CI/CD · шлюз схвалення · журнал аудиту |
+| [ai-platform-security-baseline](https://github.com/boryslavdeputat/ai-platform-security-baseline) | Модель загроз AI платформ · перевірка контролів |
+| [infra-automation-toolkit](https://github.com/boryslavdeputat/infra-automation-toolkit) | Перевірки здоров'я · очищення витрат · вікна патчингу |
+| [llm-observability-kit](https://github.com/boryslavdeputat/llm-observability-kit) | Метрики LLM · Grafana · алерти Prometheus |
+
+</details>
+
+<details open>
 <summary><b>Локальна інфраструктура / Hyper-V / VMware у хмару</b></summary>
 
 | Репозиторій | Фокус |
