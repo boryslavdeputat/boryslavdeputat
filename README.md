@@ -28,6 +28,8 @@
 
 ## About
 
+**Languages:** [English](README.md) · [Українська](README.uk.md)
+
 **Boryslav Deputat** - systems and cloud engineer in **Austin, TX**.  
 **US citizen** with **Ukrainian roots**.
 
